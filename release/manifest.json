@@ -7,5 +7,10 @@
   ],
   "preferences": {
     "features": []
+  },
+  "sandbox": {
+    "network": "internet",
+    "listen": "loopback",
+    "gpu": false
   }
 }
